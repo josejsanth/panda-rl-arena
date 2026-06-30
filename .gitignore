@@ -1,0 +1,28 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Byte compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated rollout artifacts
+examples/out/
+*.gif
+*.mp4
+frames_*/
+
+# OS files
+.DS_Store
